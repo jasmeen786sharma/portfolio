@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jasmeen Sharma | Cloud Computing & Full-Stack Engineer Portfolio</title>
+    <meta name="description" content="Portfolio of Jasmeen Sharma, B.Tech CSE Cloud Computing graduate from Shoolini University. Specialized in AWS, React.js, Node.js, and DevOps integrations.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Sora:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Tech Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+    <!-- Background Dynamic Particle Canvas -->
+    <canvas id="cloud-canvas"></canvas>
+    
+    <!-- Navigation Bar (Floating Capsule Style) -->
+    <div class="nav-capsule-wrapper">
+        <header class="navbar-container">
+            <div class="navbar-wrapper">
+                <a href="#home" class="logo">
+                    <span class="logo-icon"><i class="fa-solid fa-cloud-sun"></i></span>
+                    <span class="logo-text">Jasmeen<span class="highlight">.dev</span></span>
+                </a>
+                
+                <nav class="nav-links" id="nav-links">
+                    <a href="#home" class="nav-item active">Home</a>
+                    <a href="#about" class="nav-item">About</a>
+                    <a href="#skills" class="nav-item">Skills</a>
+                    <a href="#certifications" class="nav-item">Certifications</a>
+                    <a href="#projects" class="nav-item">Projects</a>
+                    <a href="#contact" class="nav-item">Contact</a>
+                </nav>
+                
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </header>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <div class="badge-container">
+                    <span class="status-indicator-dot pulse"></span>
+                    <span class="badge-text">Seeking Cloud Associate & Dev Opportunities</span>
+                </div>
+                
+                <h1 class="hero-title">
+                    Hi, I'm <span class="gradient-text">Jasmeen Sharma</span>
+                </h1>
+                
+                <h2 class="hero-subtitle">
+                    B.Tech CSE Specalized in <span id="typewriter"></span><span class="cursor">|</span>
+                </h2>
+                
+                <p class="hero-desc">
+                    Computer Science Engineering graduate specializing in Cloud Computing. Proficient in designing scalable cloud deployments, automated CI/CD infrastructures, and full-stack applications with React, Node.js, and AWS.
+                </p>
+                
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">
+                        <i class="fa-solid fa-cloud"></i> Explore Projects
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <i class="fa-solid fa-comment-dots"></i> Connect Me
+                    </a>
+                </div>
+            </div>
+
+            <!-- Organic SVG Cloud Graphic with Wave Paths -->
+            <div class="cloud-graphic-container glass">
+                <svg class="cloud-infrastructure-svg" viewBox="0 0 500 450" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <!-- Glow Filter -->
+                        <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+                            <feGaussianBlur stdDeviation="6" result="blur" />
+                            <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                        </filter>
+                        
+                        <!-- Soft Pastel Cloud Gradients -->
+                        <linearGradient id="pastelCloud1" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#ffffff" />
+                            <stop offset="100%" stop-color="#bae6fd" />
+                        </linearGradient>
+                        <linearGradient id="pastelCloud2" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.8" />
+                            <stop offset="100%" stop-color="#c084fc" stop-opacity="0.4" />
+                        </linearGradient>
+                        
+                        <!-- Flow Line Gradients -->
+                        <linearGradient id="waveFlowGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" stop-color="#0284c7" stop-opacity="0.7" />
+                            <stop offset="50%" stop-color="#c084fc" stop-opacity="0.4" />
+                            <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0" />
+                        </linearGradient>
+                    </defs>
+
+                    <!-- Organic Fluid Wave/Flow Lines (Data streams) -->
+                    <g stroke="url(#waveFlowGrad)" stroke-width="3" fill="none" stroke-linecap="round">
+                        <!-- Curved flowing paths (Organic waves) -->
+                        <path class="flow-path-left" d="M 250 145 C 200 170, 160 220, 100 240 C 60 255, 60 290, 80 330" />
+                        <path class="flow-path-midleft" d="M 250 145 C 210 180, 200 230, 185 270 C 175 290, 170 310, 175 330" />
+                        <path class="flow-path-mid" d="M 250 145 C 265 190, 235 240, 250 280 C 255 295, 255 310, 250 330" stroke-width="3.5" />
+                        <path class="flow-path-midright" d="M 250 145 C 290 180, 300 230, 315 270 C 325 290, 330 310, 325 330" />
+                        <path class="flow-path-right" d="M 250 145 C 300 170, 340 220, 400 240 C 440 255, 440 290, 420 330" />
+                    </g>
+
+                    <!-- Flowing Particles along organic paths -->
+                    <g fill="#0284c7" filter="url(#softGlow)">
+                        <circle class="data-particle p-left" r="5" />
+                        <circle class="data-particle p-midleft" r="4.5" />
+                        <circle class="data-particle p-mid" r="5.5" />
+                        <circle class="data-particle p-midright" r="4.5" />
+                        <circle class="data-particle p-right" r="5" />
+                    </g>
+
+                    <!-- Organic Device Capsules (Bottom Row) -->
+                    <!-- 1. Left: Desktop Capsule -->
+                    <g class="device-group" transform="translate(50, 320)">
+                        <rect x="0" y="5" width="60" height="42" rx="14" fill="#ffffff" stroke="#bae6fd" stroke-width="2" />
+                        <rect x="5" y="10" width="50" height="32" rx="9" fill="#0f172a" />
+                        <path d="M 22 47 L 38 47 L 35 58 L 25 58 Z" fill="#94a3b8" />
+                        <ellipse cx="30" cy="58" rx="15" ry="3" fill="#cbd5e1" />
+                        <circle cx="30" cy="26" r="3.5" fill="#38bdf8" class="pulse-screen" />
+                    </g>
+
+                    <!-- 2. Mid-Left: Tablet Capsule -->
+                    <g class="device-group" transform="translate(150, 320)">
+                        <rect x="0" y="8" width="50" height="38" rx="12" fill="#ffffff" stroke="#bae6fd" stroke-width="2" />
+                        <rect x="4" y="12" width="42" height="30" rx="8" fill="#0f172a" />
+                        <circle cx="25" cy="42" r="1.5" fill="#cbd5e1" />
+                    </g>
+
+                    <!-- 3. Middle: Cloud Server Node Capsule -->
+                    <g class="device-group" transform="translate(225, 305)">
+                        <rect x="0" y="0" width="50" height="65" rx="18" fill="#ffffff" stroke="#0284c7" stroke-width="2" />
+                        <!-- Server lines -->
+                        <rect x="5" y="8" width="40" height="13" rx="6" fill="#f1f5f9" />
+                        <circle cx="15" cy="14.5" r="2.5" fill="#10b981" class="pulse-green" />
+                        <rect x="5" y="26" width="40" height="13" rx="6" fill="#f1f5f9" />
+                        <circle cx="15" cy="32.5" r="2.5" fill="#10b981" class="pulse-green" />
+                        <rect x="5" y="44" width="40" height="13" rx="6" fill="#f1f5f9" />
+                        <circle cx="15" cy="50.5" r="2.5" fill="#10b981" class="pulse-green" />
+                    </g>
+
+                    <!-- 4. Mid-Right: Mobile Capsule -->
+                    <g class="device-group" transform="translate(310, 320)">
+                        <rect x="0" y="3" width="30" height="52" rx="10" fill="#ffffff" stroke="#bae6fd" stroke-width="2" />
+                        <rect x="3" y="7" width="24" height="44" rx="7" fill="#0f172a" />
+                        <circle cx="15" cy="51" r="1.5" fill="#cbd5e1" />
+                    </g>
+
+                    <!-- 5. Right: Laptop Capsule -->
+                    <g class="device-group" transform="translate(380, 320)">
+                        <rect x="5" y="5" width="60" height="40" rx="12" fill="#ffffff" stroke="#bae6fd" stroke-width="2" />
+                        <rect x="9" y="9" width="52" height="32" rx="8" fill="#0f172a" />
+                        <path d="M 0 45 L 70 45 L 63 53 L 7 53 Z" fill="#cbd5e1" stroke="#bae6fd" stroke-width="2" />
+                        <circle cx="35" cy="25" r="3.5" fill="#38bdf8" class="pulse-screen" />
+                    </g>
+
+                    <!-- Layered Organic Cloud Graphic (Top) -->
+                    <!-- Cloud Layer 1 (Back, Purple tint) -->
+                    <path class="organic-cloud-back" d="M 170 100 
+                             C 150 100, 140 85, 150 70 
+                             C 145 50, 175 35, 200 45 
+                             C 215 35, 245 40, 255 55 
+                             C 270 45, 300 50, 310 70 
+                             C 330 75, 335 95, 320 110 
+                             C 310 115, 290 120, 270 115 
+                             L 170 100" fill="url(#pastelCloud2)" />
+
+                    <!-- Cloud Layer 2 (Front, Sky Blue/White) -->
+                    <g class="cloud-body-group" filter="url(#softGlow)">
+                        <path d="M 150 110 
+                                 C 130 110, 120 90, 135 75 
+                                 C 130 50, 165 30, 195 45 
+                                 C 210 25, 250 25, 265 45 
+                                 C 285 30, 320 40, 325 65 
+                                 C 345 75, 345 100, 330 115 
+                                 C 320 125, 295 125, 275 125 
+                                 L 150 125 Z" fill="url(#pastelCloud1)" />
+                        <!-- Subtle cloud inner arch -->
+                        <path d="M 165 95 C 180 75, 230 65, 275 85" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.7" />
+                        <text x="245" y="100" text-anchor="middle" font-family="'Sora', sans-serif" font-weight="800" font-size="14" fill="#0284c7" letter-spacing="1.5">CLOUD</text>
+                    </g>
+                </svg>
+            </div>
+        </section>
+
+        <!-- Wave Divider 1: Transition Hero to About -->
+        <div class="wave-divider-wrapper">
+            <svg class="wave-svg" viewBox="0 0 1440 100" preserveAspectRatio="none">
+                <path d="M0,48 C180,96 360,112 540,96 C720,80 900,32 1080,24 C1260,16 1410,48 1440,64 L1440,100 L0,100 Z" fill="#ffffff"></path>
+            </svg>
+        </div>
+
+        <!-- About Section -->
+        <section id="about" class="about-section white-bg">
+            <div class="section-container">
+                <h2 class="section-title"><span class="title-number">01.</span> Profile Summary</h2>
+                
+                <div class="about-grid">
+                    <div class="about-text-content">
+                        <p>
+                            I am a Computer Science Engineering graduate specializing in <strong>Cloud Computing</strong> from <strong>Shoolini University, Solan</strong> (Graduating class of 2026). My technical expertise focuses on bridging full-stack web applications with cloud infrastructures to design automated, highly resilient, and responsive services.
+                        </p>
+                        <p>
+                            I have built applications using modern Javascript technologies (React.js, Node.js) and database layers (SQL/NoSQL) while managing deployments through version control pipelines. My focus is on writing efficient code and applying Infrastructure-as-Code paradigms to automate setups.
+                        </p>
+                        <p>
+                            I am actively seeking opportunities as an entry-level **Software Developer, Full-Stack Developer, or Cloud Associate** to apply my development and system optimization skills.
+                        </p>
+                        
+                        <!-- Education Subsegment -->
+                        <div class="education-block">
+                            <h3><i class="fa-solid fa-graduation-cap"></i> Education Timeline</h3>
+                            <div class="timeline-item">
+                                <div class="timeline-header">
+                                    <h4>Bachelor of Technology (B.Tech)</h4>
+                                    <span class="timeline-date">August 2022 – May 2026</span>
+                                </div>
+                                <p class="timeline-meta">Computer Science & Engineering (Cloud Computing) | Shoolini University, Solan</p>
+                                <p class="timeline-score"><strong>Academic Performance:</strong> 8.82 CGPA</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cloud-diagram-box glass">
+                        <div class="cloud-architecture-visual">
+                            <div class="arch-layer gateway">
+                                <div class="arch-node"><i class="fa-solid fa-route"></i> Route 53</div>
+                                <div class="arch-node"><i class="fa-solid fa-shield-halved"></i> API Gateway</div>
+                            </div>
+                            <div class="arch-arrow"><i class="fa-solid fa-arrow-down-long"></i></div>
+                            <div class="arch-layer compute">
+                                <div class="arch-node"><i class="fa-brands fa-react"></i> React App</div>
+                                <div class="arch-node"><i class="fa-brands fa-node-js"></i> Node.js API</div>
+                            </div>
+                            <div class="arch-arrow"><i class="fa-solid fa-arrow-down-long"></i></div>
+                            <div class="arch-layer data">
+                                <div class="arch-node"><i class="fa-solid fa-database"></i> RDS SQL</div>
+                                <div class="arch-node"><i class="fa-solid fa-cloud"></i> S3 AWS</div>
+                            </div>
+                        </div>
+                        <div class="visual-label">Academic Cloud Integration Stack</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Wave Divider 2: Transition About to Skills (Into Soft Purple/Blue) -->
+        <div class="wave-divider-wrapper top-white">
+            <svg class="wave-svg" viewBox="0 0 1440 100" preserveAspectRatio="none">
+                <path d="M0,32 C240,96 480,96 720,64 C960,32 1200,16 1440,32 L1440,0 L0,0 Z" fill="#ffffff"></path>
+            </svg>
+        </div>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="section-container">
+                <h2 class="section-title"><span class="title-number">02.</span> Core Skills</h2>
+                <p class="section-subtitle">A balanced stack covering client interfaces, server configurations, databases, and DevOps methodologies.</p>
+                
+                <div class="skills-grid">
+                    <!-- Languages -->
+                    <div class="skill-category-card glass">
+                        <div class="category-header">
+                            <i class="fa-solid fa-code"></i>
+                            <h3>Programming Languages</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><i class="fa-brands fa-square-js text-yellow"></i> JavaScript (ES6+)</li>
+                            <li><i class="fa-brands fa-python text-blue"></i> Python</li>
+                            <li><i class="fa-solid fa-terminal text-purple"></i> C++</li>
+                            <li><i class="fa-solid fa-database text-cyan"></i> SQL</li>
+                        </ul>
+                    </div>
+
+                    <!-- Web & Frameworks -->
+                    <div class="skill-category-card glass">
+                        <div class="category-header">
+                            <i class="fa-solid fa-layer-group"></i>
+                            <h3>Development & Frameworks</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><i class="fa-brands fa-react text-cyan"></i> React.js</li>
+                            <li><i class="fa-brands fa-node-js text-green"></i> Node.js & Express</li>
+                            <li><i class="fa-brands fa-bootstrap text-purple"></i> Bootstrap & HTML/CSS</li>
+                            <li><i class="fa-solid fa-network-wired text-blue"></i> REST APIs & Integration</li>
+                        </ul>
+                    </div>
+
+                    <!-- Systems & Cloud -->
+                    <div class="skill-category-card glass">
+                        <div class="category-header">
+                            <i class="fa-solid fa-cloud-arrow-up"></i>
+                            <h3>Cloud & Infrastructure</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><i class="fa-brands fa-aws text-orange"></i> AWS Services (EC2, S3, RDS)</li>
+                            <li><i class="fa-solid fa-database text-green"></i> Database Management Systems</li>
+                            <li><i class="fa-brands fa-git-alt text-orange"></i> Git, GitHub & VS Code</li>
+                            <li><i class="fa-solid fa-gears text-blue"></i> Software Dev Lifecycle (SDLC)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Professional Qualities -->
+                    <div class="skill-category-card glass">
+                        <div class="category-header">
+                            <i class="fa-solid fa-lightbulb"></i>
+                            <h3>Mindsets & Practices</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><i class="fa-solid fa-brain text-purple"></i> Data Structures & Algorithms</li>
+                            <li><i class="fa-solid fa-users text-cyan"></i> Design Thinking & Problem Solving</li>
+                            <li><i class="fa-solid fa-people-group text-green"></i> Relationship Building</li>
+                            <li><i class="fa-solid fa-shield-heart text-blue"></i> Stress Management & Passion</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Wave Divider 3: Transition Skills to Certifications -->
+        <div class="wave-divider-wrapper">
+            <svg class="wave-svg" viewBox="0 0 1440 100" preserveAspectRatio="none">
+                <path d="M0,64 C120,48 240,16 480,24 C720,32 960,80 1200,80 C1320,80 1410,64 1440,48 L1440,100 L0,100 Z" fill="#ffffff"></path>
+            </svg>
+        </div>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="certifications-section white-bg">
+            <div class="section-container">
+                <h2 class="section-title"><span class="title-number">03.</span> Certifications</h2>
+                <p class="section-subtitle">Academic and industry credentials focused on AWS Cloud Engineering and Generative AI.</p>
+                
+                <div class="certifications-grid">
+                    <div class="cert-card glass">
+                        <div class="cert-badge"><i class="fa-brands fa-aws"></i></div>
+                        <div class="cert-info">
+                            <h4>AWS Practitioner Course</h4>
+                            <p class="cert-issuer">CBitss, Chandigarh</p>
+                        </div>
+                    </div>
+                    <div class="cert-card glass">
+                        <div class="cert-badge"><i class="fa-brands fa-aws"></i></div>
+                        <div class="cert-info">
+                            <h4>AWS Academy Cloud Security Foundations</h4>
+                            <p class="cert-issuer">AWS Academy Program</p>
+                        </div>
+                    </div>
+                    <div class="cert-card glass">
+                        <div class="cert-badge"><i class="fa-brands fa-aws"></i></div>
+                        <div class="cert-info">
+                            <h4>AWS Academy Cloud Architecting</h4>
+                            <p class="cert-issuer">AWS Academy Program</p>
+                        </div>
+                    </div>
+                    <div class="cert-card glass">
+                        <div class="cert-badge"><i class="fa-brands fa-aws"></i></div>
+                        <div class="cert-info">
+                            <h4>AWS Academy Cloud Developing</h4>
+                            <p class="cert-issuer">AWS Academy Program</p>
+                        </div>
+                    </div>
+                    <div class="cert-card glass text-blue-card">
+                        <div class="cert-badge"><i class="fa-brands fa-google text-blue"></i></div>
+                        <div class="cert-info">
+                            <h4>Virtual Internship: Google Cloud Generative AI</h4>
+                            <p class="cert-issuer">Google Cloud (June – July 2025)</p>
+                        </div>
+                    </div>
+                    <div class="cert-card glass">
+                        <div class="cert-badge"><i class="fa-solid fa-microchip"></i></div>
+                        <div class="cert-info">
+                            <h4>AI Tools & ChatGPT Workshop</h4>
+                            <p class="cert-issuer">be10X Certified (June 2026)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Wave Divider 4: Transition Certifications to Projects -->
+        <div class="wave-divider-wrapper top-white">
+            <svg class="wave-svg" viewBox="0 0 1440 100" preserveAspectRatio="none">
+                <path d="M0,48 C360,96 720,16 1080,48 C1260,64 1410,80 1440,80 L1440,0 L0,0 Z" fill="#ffffff"></path>
+            </svg>
+        </div>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <div class="section-container">
+                <h2 class="section-title"><span class="title-number">04.</span> Technical Projects</h2>
+                <p class="section-subtitle">Academic deployments and production services synchronized directly with GitHub.</p>
+                
+                <!-- Project Grid container -->
+                <div class="projects-grid" id="github-projects-container">
+                    <!-- Loading Skeletons -->
+                    <div class="project-card skeleton glass">
+                        <div class="card-loader title"></div>
+                        <div class="card-loader line"></div>
+                        <div class="card-loader line-short"></div>
+                        <div class="card-loader bottom"></div>
+                    </div>
+                    <div class="project-card skeleton glass">
+                        <div class="card-loader title"></div>
+                        <div class="card-loader line"></div>
+                        <div class="card-loader line-short"></div>
+                        <div class="card-loader bottom"></div>
+                    </div>
+                    <div class="project-card skeleton glass">
+                        <div class="card-loader title"></div>
+                        <div class="card-loader line"></div>
+                        <div class="card-loader line-short"></div>
+                        <div class="card-loader bottom"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Wave Divider 5: Transition Projects to Hobbies -->
+        <div class="wave-divider-wrapper">
+            <svg class="wave-svg" viewBox="0 0 1440 100" preserveAspectRatio="none">
+                <path d="M0,32 C240,96 480,96 720,64 C960,32 1200,16 1440,32 L1440,100 L0,100 Z" fill="#ffffff"></path>
+            </svg>
+        </div>
+
+        <!-- Hobbies & Languages Grid Section -->
+        <section class="details-extra-section white-bg">
+            <div class="section-container" style="padding-top: 50px; padding-bottom: 50px;">
+                <div class="details-grid">
+                    <!-- Interests & Hobbies -->
+                    <div class="details-box glass">
+                        <h3><i class="fa-solid fa-cubes"></i> Interests & Hobbies</h3>
+                        <div class="hobbies-list">
+                            <span class="hobby-tag"><i class="fa-solid fa-utensils"></i> Cooking</span>
+                            <span class="hobby-tag"><i class="fa-solid fa-music"></i> Dancing (Bhangra)</span>
+                            <span class="hobby-tag"><i class="fa-solid fa-microchip"></i> Emerging Technologies</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Languages -->
+                    <div class="details-box glass">
+                        <h3><i class="fa-solid fa-language"></i> Language Proficiency</h3>
+                        <div class="languages-list">
+                            <div class="lang-progress-bar">
+                                <span class="lang-name">English</span>
+                                <div class="progress-track"><div class="progress-fill" style="width: 90%;"></div></div>
+                            </div>
+                            <div class="lang-progress-bar">
+                                <span class="lang-name">Hindi</span>
+                                <div class="progress-track"><div class="progress-fill" style="width: 95%;"></div></div>
+                            </div>
+                            <div class="lang-progress-bar">
+                                <span class="lang-name">Punjabi</span>
+                                <div class="progress-track"><div class="progress-fill" style="width: 100%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Wave Divider 6: Transition Hobbies to Contact -->
+        <div class="wave-divider-wrapper top-white">
+            <svg class="wave-svg" viewBox="0 0 1440 100" preserveAspectRatio="none">
+                <path d="M0,64 C240,16 480,80 720,80 C960,80 1200,32 1440,48 L1440,0 L0,0 Z" fill="#ffffff"></path>
+            </svg>
+        </div>
+
+        <!-- Contact Section (Centered Link layout, Dispatch Box Removed) -->
+        <section id="contact" class="contact-section">
+            <div class="section-container">
+                <h2 class="section-title" style="justify-content: center;"><span class="title-number">05.</span> Establish Handshake</h2>
+                <p class="section-subtitle" style="text-align: center; margin-left: auto; margin-right: auto;">
+                    Reach out to request full resume credentials, discuss software development roles, or establish a network connection.
+                </p>
+                
+                <div class="contact-grid-centered">
+                    <!-- Centered Contact Cards layout (No Form Box) -->
+                    <div class="contact-cards-container">
+                        <div class="contact-info-card glass">
+                            <span class="info-icon"><i class="fa-solid fa-envelope"></i></span>
+                            <div class="info-content">
+                                <h4>Email Handshake</h4>
+                                <a href="mailto:jasmeensharma82@gmail.com" class="info-link">jasmeensharma82@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-card glass">
+                            <span class="info-icon"><i class="fa-brands fa-github"></i></span>
+                            <div class="info-content">
+                                <h4>Git Repositories</h4>
+                                <a href="https://github.com/jasmeen786sharma" target="_blank" rel="noopener noreferrer" class="info-link">github.com/jasmeen786sharma</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-card glass">
+                            <span class="info-icon"><i class="fa-solid fa-phone"></i></span>
+                            <div class="info-content">
+                                <h4>Phone Connection</h4>
+                                <a href="tel:+918360021592" class="info-link">+91-8360021592</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-card glass">
+                            <span class="info-icon"><i class="fa-solid fa-location-dot"></i></span>
+                            <div class="info-content">
+                                <h4>Location</h4>
+                                <span class="info-link-static">Nangal, Punjab, India</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-centered-status glass">
+                        <span class="status-badge"><span class="status-indicator-dot pulse"></span> Active Availability</span>
+                        <p class="status-text">Open for entry-level Software Developer, Full-Stack Developer, or Cloud Associate positions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-container">
+        <div class="footer-wrapper">
+            <p>&copy; 2026 Jasmeen Sharma. All Systems Active.</p>
+            <div class="footer-tech-stack">
+                <span><i class="fa-solid fa-code"></i> HTML5/CSS3</span>
+                <span><i class="fa-brands fa-square-js"></i> Vanilla JS</span>
+                <span><i class="fa-brands fa-github-alt"></i> GitHub Rest API</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js?v=3"></script>
+</body>
+</html>
